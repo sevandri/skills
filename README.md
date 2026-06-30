@@ -1,6 +1,5 @@
 # Skills For Project Documentation
 
-
 ▲ Skills
 
 A skill for developers and teams to generate complete, internally-consistent project documentation suites.
